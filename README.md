@@ -17,13 +17,13 @@ Un lessico operativo: momentum, espansione e contrazione, metabolizzazione.
 
 ## Codice
 
-- [fitnessesistenziale](https://github.com/kallifane/fitnessesistenziale)
-- [mai-drugs](https://github.com/kallifane/mai-drugs)
+- [fitnessesistenziale](https://github.com/kallifane/fitnessesistenziale) — la forma pubblica di Fitness Esistenziale.
+- [mai-drugs](https://github.com/kallifane/mai-drugs) — monitora le scorte di farmaci, chiede le impegnative al medico e ricorda il ritiro in farmacia o in ospedale.
 
 ## In costruzione
 
-- `mai-activities`
-- `mai-mail`
+- `mai-activities` — decidere cosa fare ogni mattina brucia l'energia migliore della giornata: un assistente che mappa i task sugli obiettivi e sceglie per te.
+- `mai-mail` — un filtro email che legge la inbox al posto tuo, decide cosa conta e impara dalle tue correzioni.
 
 ## Contatti
 
