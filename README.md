@@ -15,6 +15,10 @@ Sono un **Polipath**. Il filo che tiene insieme i miei percorsi è la **frizione
 Quattro pilastri: intenzionalità radicale, responsabilità come energia, disciplina come estetica, presenza e profondità.
 Un lessico operativo: momentum, espansione e contrazione, metabolizzazione.
 
+## Musica
+
+Faccio il DJ. Il mixer, il beatmatching, un brano che entra nell'altro. È metabolizzazione, come la scrittura: quello che attraverso diventa ritmo.
+
 ## Codice
 
 - [fitnessesistenziale](https://github.com/kallifane/fitnessesistenziale) — la forma pubblica di Fitness Esistenziale.
