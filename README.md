@@ -9,20 +9,25 @@ Sono un **Polipath**. Il filo che tiene insieme i miei percorsi è la **frizione
 - **Scrivo** → [substack.com/@kallifane](https://substack.com/@kallifane)
 - **Fitness Esistenziale** → [fitness-esistenziale.com](https://fitness-esistenziale.com/)
 - **Life Compass** → [fitness-esistenziale.com/life-compass.html](https://fitness-esistenziale.com/life-compass.html)
+- **Suono** → [Mixcloud](https://www.mixcloud.com/massimiliano-davoli2/) · [Instagram](https://www.instagram.com/g_dj_max3.0/)
 
 ## Fitness Esistenziale in breve
 
 Quattro pilastri: intenzionalità radicale, responsabilità come energia, disciplina come estetica, presenza e profondità.
 Un lessico operativo: momentum, espansione e contrazione, metabolizzazione.
 
-## Musica
-
-Faccio il DJ. Il mixer, il beatmatching, un brano che entra nell'altro. È metabolizzazione, come la scrittura: quello che attraverso diventa ritmo.
-
 ## Codice
 
 - [fitnessesistenziale](https://github.com/kallifane/fitnessesistenziale) — la forma pubblica di Fitness Esistenziale.
 - [mai-drugs](https://github.com/kallifane/mai-drugs) — monitora le scorte di farmaci, chiede le impegnative al medico e ricorda il ritiro in farmacia o in ospedale.
+
+## Musica
+
+Sono anche **G dj aka The Urban Monk**. House e tech-house da Bologna, mix lunghi registrati in una take sola, senza mastering: più veri che perfetti.
+
+Le mie playlist nascono in palestra, provate dal corpo prima che dalla testa. Il set è un rito: separazione, margine, aggregazione. Non è silenzio — sto cercando la frequenza giusta da condividere.
+
+*Music, connection, soul.*
 
 ## In costruzione
 
